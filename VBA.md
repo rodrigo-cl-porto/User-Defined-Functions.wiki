@@ -1,5 +1,3 @@
-# Visual Basic Application
-
 <table>
     <thead>
         <tr>
