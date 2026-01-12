@@ -5,4 +5,4 @@
 - [DisableRefreshAll](DisableRefreshAll)
 - [EnableRefreshAll](EnableRefreshAll)
 
-# Power Query
+# [Power Query](Power-Query-(M-Code))
