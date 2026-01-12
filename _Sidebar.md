@@ -1,4 +1,5 @@
 # [Home](Home)
+
 # [VBA](VBA)
 - [AreArraysEquals](AreArraysEquals)
 - [AutoFillFormulas](AutoFillFormulas)
@@ -6,5 +7,6 @@
 - [DisableRefreshAll](DisableRefreshAll)
 - [EnableRefreshAll](EnableRefreshAll)
 - [FileExists](FileExists)
+- [FileNameIsValid](FileNameIsValid)
 
 # [Power Query](Power-Query-(M-Code))
