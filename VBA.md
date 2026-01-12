@@ -1,134 +1,163 @@
-# [`AreArraysEquals`](/src/vba/AreArraysEqual.vba)
+# Visual Basic Application
 
-Compares two arrays to check if they are equal, meaning they have the same size and identical elements in the same order.
-
-## Syntax
-
-```vb
-AreArraysEqual( _
-    Array1 As Variant, _
-    Array2 As Variant _
-) As Boolean
-```
-
-## Parameters
-- `Array1`: First array to compare
-- `Array2`: Second array to compare
-
-## Return Value
-
-Returns `True` if both arrays are equal, `False` otherwise.
-
-## Remarks
-
-- Arrays must have the same upper and lower bounds
-- Arrays must have identical elements in the same positions
-- The function performs an element-by-element comparison
-- Returns `False` if arrays have different sizes
-- Can compare arrays of any type since parameters are declared as Variant
-
-## Example
-
-```vb
-Dim arr1 As Variant: arr1 = Array(1, 2, 3)
-Dim arr2 As Variant: arr2 = Array(1, 2, 3)
-
-If AreArraysEqual(arr1, arr2) Then
-    Debug.Print "Arrays are equal"
-Else
-    Debug.Print "Arrays are different"
-End If
-```
-
-# [`AutoFillFormulas`](/src/vba/AutoFillFormulas.vba)
-
-Automatically fills formulas across a range using a reference cell's formula. The reference cell can be either the first or last cell containing a formula in the range.
-
-## Syntax
-
-```vb
-AutoFillFormulas( _
-    rng As Range, _
-    Optional UseLastCellAsRef As Boolean = False _
-)
-```
-
-## Parameters
-
-- `rng`: The range where formulas will be filled
-- `UseLastCellAsRef`: (_optional_) Boolean flag to determine which cell to use as reference
-    - `False` (Default): Uses the first cell with formula as reference
-    - `True`: Uses the last cell with formula as reference
-
-## Remarks
-
-- Does nothing if the range is empty (Nothing) or contains only one cell
-- Only works if the range contains at least one formula
-- Uses R1C1 formula notation to ensure proper relative references when filling
-- Only fills formulas in cells that are part of the specified range
-- Requires the helper function [`RangeHasAnyFormula`](#rangehasanyformula) to check for formulas in the range
-
-## Example
-
-```vb
-Dim rng As Range
-Set rng = Range("A1:A10")
-AutoFillFormulas rng 'Uses first formula cell as reference
-
-'Or using the last cell as reference:
-AutoFillFormulas rng, True
-```
-
-# [`CleanString`](/src/vba/CleanString.vba)
-
-Cleans a string by removing or replacing special and control characters with spaces.
-
-## Syntax
-
-```vb
-CleanString( _
-    myString As String, _
-    Optional ReplaceBySpace As Boolean = True, _
-    Optional ConvertNonBreakingSpace As Boolean = True _
-) As String
-```
-
-## Parameters
-
-- `myString`: The input string to be cleaned
-- `ReplaceBySpace`: (_optional_) Boolean flag that determines if special characters should be replaced by spaces
-    - `True` (Default): Replaces special characters with spaces
-    - `False`: Removes special characters without replacement
-- `ConvertNonBreakingSpace`: (_optional_) Boolean flag to handle non-breaking spaces
-    - `True` (Default): Converts non-breaking spaces (ASCII 160) to regular spaces
-    - `False`: Leaves non-breaking spaces unchanged
-
-## Return Value
-
-Returns the cleaned string with special characters either removed or replaced by spaces.
-
-## Remarks
-- Removes ASCII control characters (0-31)
-- Handles special characters like ASCII 127, 129, 141, 143, 144, and 157
-- Converts non-breaking spaces to regular spaces (when enabled)
-- Trims leading and trailing spaces from the final result
-- Preserves all other printable characters
-
-## Example
-
-```vb
-Dim cleanedStr As String
-
-' Replace special characters with spaces
-cleanedStr = CleanString("Hello" & Chr(0) & "World")
-Debug.Print cleanedStr ' Result: "Hello World"
-
-' Remove special characters
-cleanedStr = CleanString("Hello" & Chr(0) & "World", False)
-Debug.Print cleanedStr ' Result: "HelloWorld"
-
-' Keep non-breaking spaces
-cleanedStr = CleanString("Hello" & Chr(160) & "World", True, False)
-Debug.Print cleanedStr ' Result: Original string unchanged
-```
-
+<table>
+    <thead>
+        <tr>
+            <th>Function</th>
+            <th>Description</th>
+            <th>Documentation</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><a href="./src/vba/AreArraysEquals.vba"><code>AreArraysEquals</code></a></td>
+            <td>Checks if two arrays are equal</td>
+            <td align="center"><a href="./docs/vba/AreArraysEquals.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/AutoFillFormulas.vba"><code>AutoFillFormulas</code></a></td>
+            <td>Automatically fills formulas across a range using a reference cell's formula</td>
+            <td align="center"><a href="./docs/vba/AutoFillFormulas.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/CleanString.vba"><code>CleanString</code></a></td>
+            <td>Cleans a string by removing or replacing special and control characters with spaces</td>
+            <td align="center"><a href="./docs/vba/CleanString.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/DisableRefreshAll.vba"><code>DisableRefreshAll</code></a></td>
+            <td>Disables the "Refresh All" option for all <abbr title="Object Linking and Embedding, Database">OLEDB</abbr> connections in a workbook</td>
+            <td align="center"><a href="./docs/vba/DisableRefreshAll.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/EnableRefreshAll.vba"><code>EnableRefreshAll</code></a></td>
+            <td>Enables the "Refresh All" option for all <abbr title="Object Linking and Embedding, Database">OLEDB</abbr> connections in a workbook</td>
+            <td align="center"><a href="./docs/vba/EnableRefreshAll.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/FileExists.vba"><code>FileExists</code></a></td>
+            <td>Checks if a file exists at the specified file path.</td>
+            <td align="center"><a href="./docs/vba/FileExists.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/FileNameIsValid.vba"><code>FileNameIsValid</code></a></td>
+            <td>Checks if a given name can be used as a valid file name</td>
+            <td align="center"><a href="./docs/vba/FileNameIsValid.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/GetAllFileNames.vba"><code>GetAllFileNames</code></a></td>
+            <td>Retrieves an array of all file names from a folder and its subfolders</td>
+            <td align="center"><a href="./docs/vba/GetAllFileNames.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/GetLetters.vba"><code>GetLetters</code></a></td>
+            <td>Extracts ASCII letters from a string, in lowercase/td>
+            <td align="center"><a href="./docs/vba/GetLetters.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/GetMonthNumberFromName.vba"><code>GetMonthNumberFromName</code></a></td>
+            <td>Converts a month name to its corresponding numeric value</td>
+            <td align="center"><a href="./docs/vba/GetMonthNumberFromName.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/GetStringBetween.vba"><code>GetStringBetween</code></a></td>
+            <td>Extracts a string between two specified delimiters</td>
+            <td align="center"><a href="./docs/vba/GetStringBetween.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/GetStringWithSubstringInArray.vba"><code>GetStringWithSubstringInArray</code></a></td>
+            <td>Searches through an array of strings and returns the first string that contains a specified substring</td>
+            <td align="center"><a href="./docs/vba/GetStringWithSubstringInArray.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/GetTableColumnNames.vba"><code>GetTableColumnNames</code></a></td>
+            <td>Returns the column names of an Excel table</td>
+            <td align="center"><a href="./docs/vba/GetTableColumnNames.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/IsAllTrue.vba"><code>IsAllTrue</code></a></td>
+            <td>Checks if all elements in a boolean array are <code>True</code></td>
+            <td align="center"><a href="./docs/vba/IsAllTrue.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/IsInArray.vba"><code>IsInArray</code></a></td>
+            <td>Checks whether a value exists in an array</td>
+            <td align="center"><a href="./docs/vba/IsInArray.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/ListObjectExists.vba"><code>ListObjectExists</code></a></td>
+            <td>Checks whether a ListObject (Excel table) exists in a workbook</td>
+            <td align="center"><a href="./docs/vba/ListObjectExists.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/PreviousMonthNumber.vba"><code>PreviousMonthNumber</code></a></td>
+            <td>Returns the month's number that precedes the month of a given date</td>
+            <td align="center"><a href="./docs/vba/PreviousMonthNumber.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/RangeHasAnyFormula.vba"><code>RangeHasAnyFormula</code></a></td>
+            <td>Checks if a range contains any cell with formulas</td>
+            <td align="center"><a href="./docs/vba/RangeHasAnyFormula.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/RangeHasConstantValues.vba"><code>RangeHasConstantValues</code></a></td>
+            <td>Checks if a range contains any constant (non-formula) cell</td>
+            <td align="center"><a href="./docs/vba/RangeHasConstantValues.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/RangeIsHidden.vba"><code>RangeIsHidden</code></a></td>
+            <td>Checks if a range has no visible cell</td>
+            <td align="center"><a href="./docs/vba/RangeIsHidden.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/RangeToHtml.vba"><code>RangeToHtml</code></a></td>
+            <td>Converts a range into an HTML string</td>
+            <td align="center"><a href="./docs/vba/RangeToHtml.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/SendEmail.vba"><code>SendEmail</code></a></td>
+            <td>Sends an HTML email using <abbr title="Collaboration Data Objects">CDO</abbr> with <abbr title="New Technology LAN Manager">NTLM</abbr> authentication</td>
+            <td align="center"><a href="./docs/vba/SendEmail.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/SetQueryFormula.vba"><code>SetQueryFormula</code></a></td>
+            <td>Sets a Power Query formula for a query in the current workbook</td>
+            <td align="center"><a href="./docs/vba/SetQueryFormula.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/StringContains.vba"><code>StringContains</code></a></td>
+            <td>Checks if a string contains a substring</td>
+            <td align="center"><a href="./docs/vba/StringContains.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/StringEndsWith.vba"><code>StringEndsWith</code></a></td>
+            <td>Checks if a string ends with a specified substring</td>
+            <td align="center"><a href="./docs/vba/StringEndsWith.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/StringStartsWith.vba"><code>StringStartsWith</code></a></td>
+            <td>Checks if a string starts with a specified substring</td>
+            <td align="center"><a href="./docs/vba/StringStartsWith.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/SubstringIsInArray.vba"><code>SubstringIsInArray</code></a></td>
+            <td>Searches a array for any string element that contains a specified substring and returns <code>True</code> on the first match</td>
+            <td align="center"><a href="./docs/vba/SubstringIsInArray.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/Summation.vba"><code>Summation</code></a></td>
+            <td>Computes the numeric summation of a mathematical expression over an integer index range</td>
+            <td align="center"><a href="./docs/vba/Summation.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/TableHasQuery.vba"><code>TableHasQuery</code></a></td>
+            <td>Checks if a ListObject (Excel table) is associated to a query</td>
+            <td align="center"><a href="./docs/vba/TableHasQuery.md">📄</a></td>
+        </tr>
+        <tr>
+            <td><a href="./src/vba/WorksheetHasListObject.vba"><code>WorksheetHasListObject</code></a></td>
+            <td>Checks if a worksheet contains a ListObject (Excel table)</td>
+            <td align="center"><a href="./docs/vba/WorksheetHasListObject.md">📄</a></td>
+        </tr>
+    </tbody>
+</table>
