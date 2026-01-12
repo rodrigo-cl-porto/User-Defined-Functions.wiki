@@ -9,5 +9,6 @@
 - [FileExists](FileExists)
 - [FileNameIsValid](FileNameIsValid)
 - [GetAllFileNames](GetAllFileNames)
+- [GetLetters](GetLetters)
 
 # [Power Query](Power-Query-(M-Code))
