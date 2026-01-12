@@ -9,3 +9,26 @@ Here you will find both functions created by me and useful functions developed b
 - To accelerate the development of solutions in Excel, Power Query, and Power BI.
 - To maintain a versioned and easily searchable repository.
 - To reuse functions tested and validated in different contexts.
+
+# 🤝 Contributions
+
+Any contribution is welcome!
+
+You can contribute by:
+- proposing a new interesting function
+- improving an existing one
+- improving this documentation's repo
+- fixing any possible bug function or documentation error
+- helping financially through sponsorship
+
+# 🗂️ Other UDF Repositories
+
+Here is a list of very useful repos of user-defined functions:
+
+- [M](https://github.com/ImkeF/M) by Imke Feldmann
+- [M Custom Functions](https://github.com/tirnovar/m-custom-functions) by Štěpán Rešl
+- [m-custom-functions](https://github.com/tirnovar/m-custom-functions) by Tirnovar
+- [M-tools](https://github.com/acaprojects/m-tools/tree/master) by Kim Burgess
+- [PowerBi-code](https://github.com/ibarrau/PowerBi-code/tree/master) by ibarrau
+- [PowerQueryFunctions](https://github.com/OscarValerock/PowerQueryFunctions) by OscarValerock
+- [PowerQueryLib](https://github.com/ninmonkey/Ninmonkey.PowerQueryLib) by NinMonkey
