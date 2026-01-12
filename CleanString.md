@@ -1,8 +1,6 @@
-# [`CleanString`](/src/vba/CleanString.vba)
-
 Cleans a string by removing or replacing special and control characters with spaces.
 
-## Syntax
+# Syntax
 
 ```vb
 CleanString( _
@@ -12,7 +10,7 @@ CleanString( _
 ) As String
 ```
 
-## Parameters
+# Parameters
 
 - `myString`: The input string to be cleaned
 - `ReplaceBySpace`: (_optional_) Boolean flag that determines if special characters should be replaced by spaces
@@ -22,18 +20,18 @@ CleanString( _
     - `True` (Default): Converts non-breaking spaces (ASCII 160) to regular spaces
     - `False`: Leaves non-breaking spaces unchanged
 
-## Return Value
+# Return Value
 
 Returns the cleaned string with special characters either removed or replaced by spaces.
 
-## Remarks
+# Remarks
 - Removes ASCII control characters (0-31)
 - Handles special characters like ASCII 127, 129, 141, 143, 144, and 157
 - Converts non-breaking spaces to regular spaces (when enabled)
 - Trims leading and trailing spaces from the final result
 - Preserves all other printable characters
 
-## Example
+# Example
 
 ```vb
 Dim cleanedStr As String
