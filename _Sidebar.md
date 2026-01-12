@@ -8,5 +8,6 @@
 - [EnableRefreshAll](EnableRefreshAll)
 - [FileExists](FileExists)
 - [FileNameIsValid](FileNameIsValid)
+- [GetAllFileNames](GetAllFileNames)
 
 # [Power Query](Power-Query-(M-Code))
