@@ -26,5 +26,6 @@
 - [SetQueryFormula](SetQueryFormula)
 - [StringContains](StringContains)
 - [StringEndsWith](StringEndsWith)
+- [StringStartsWith](StringStartsWith)
 
 # [Power Query](Power-Query-(M-Code))
