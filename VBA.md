@@ -8,9 +8,9 @@
     </thead>
     <tbody>
         <tr>
-            <td><a href="./src/vba/AreArraysEquals.vba"><code>AreArraysEquals</code></a></td>
+            <td><a href="../blob/main/src/vba/AreArraysEquals.vba"><code>AreArraysEquals</code></a></td>
             <td>Checks if two arrays are equal</td>
-            <td align="center"><a href="./docs/vba/AreArraysEquals.md">📄</a></td>
+            <td align="center"><a href="AreArraysEquals.md">📄</a></td>
         </tr>
         <tr>
             <td><a href="./src/vba/AutoFillFormulas.vba"><code>AutoFillFormulas</code></a></td>
