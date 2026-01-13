@@ -34,7 +34,7 @@ in
     FirstText
 ```
 
-# **Credits**
+# Credits
 
 - Author: Ignacio Barrau
 - Date: 
