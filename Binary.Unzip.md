@@ -1,4 +1,4 @@
-Extracts files from a ZIP archive and returns a table of entries with file names and decompressed content.
+**Extracts files from a ZIP archive and returns a table of entries with file names and decompressed content.**
 
 # Syntax
 ```fs
