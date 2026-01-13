@@ -22,6 +22,7 @@
 - [Statistical.NormDist](Statistical.NormDist)
 - [Statistical.NormInv](Statistical.NormInv)
 - [Table.AddColumnFromList](Table.AddColumnFromList)
+- [Table.CorrelationMatrix](Table.CorrelationMatrix)
 
 # [VBA](VBA)
 
