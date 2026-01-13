@@ -14,5 +14,6 @@
 - [GetStringBetween](GetStringBetween)
 - [GetStringWithSubstringInArray](GetStringWithSubstringInArray)
 - [GetTableColumnNames](GetTableColumnNames)
+- [IsAllTrue](IsAllTrue)
 
 # [Power Query](Power-Query-(M-Code))
