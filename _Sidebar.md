@@ -19,5 +19,6 @@
 - [ListObjectExists](ListObjectExists)
 - [PreviousMonthNumber](PreviousMonthNumber)
 - [RangeHasAnyFormula](RangeHasAnyFormula)
+- [RangeHasConstantValues](RangeHasConstantValues)
 
 # [Power Query](Power-Query-(M-Code))
