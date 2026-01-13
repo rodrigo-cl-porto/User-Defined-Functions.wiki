@@ -28,6 +28,7 @@
 - [Table.RemoveBlankColumns](Table.RemoveBlankColumns)
 - [Table.TransposeCorrectly](Table.TransposeCorrectly)
 - [Text.CountChar](Text.CountChar)
+- [Text.ExtractNumbers](Text.ExtractNumbers)
 
 # [VBA](VBA)
 
