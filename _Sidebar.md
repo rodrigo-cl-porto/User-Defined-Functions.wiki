@@ -40,6 +40,7 @@
 - [Text.RemoveNumerals](Text.RemoveNumerals)
 - [Text.RemovePunctuations](Text.RemovePunctuations)
 - [Text.RemoveStopwords](Text.RemoveStopwords)
+- [Text.RemoveWeirdChars](Text.RemoveWeirdChars)
 
 # [VBA](VBA)
 
