@@ -17,6 +17,7 @@
 - [List.WeightedAverage](List.WeightedAverage)
 - [Number.FromRoman](Number.FromRoman)
 - [Number.IsInteger](Number.IsInteger)
+- [Number.IsPrime](Number.IsPrime)
 
 # [VBA](VBA)
 
