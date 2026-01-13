@@ -22,5 +22,6 @@
 - [RangeHasConstantValues](RangeHasConstantValues)
 - [RangeIsHidden](RangeIsHidden)
 - [RangeToHtml](RangeToHtml)
+- [SendEmail](SendEmail)
 
 # [Power Query](Power-Query-(M-Code))
