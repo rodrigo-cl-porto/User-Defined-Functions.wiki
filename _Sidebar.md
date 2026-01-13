@@ -20,6 +20,7 @@
 - [Number.IsPrime](Number.IsPrime)
 - [Number.ToRoman](Number.ToRoman)
 - [Statistical.NormDist](Statistical.NormDist)
+- [Statistical.NormInv](Statistical.NormInv)
 
 # [VBA](VBA)
 
