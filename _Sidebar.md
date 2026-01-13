@@ -31,6 +31,7 @@
 - [Text.ExtractNumbers](Text.ExtractNumbers)
 - [Text.HtmlToPlainText](Text.HtmlToPlainText)
 - [Text.RegexExtract](Text.RegexExtract)
+- [Text.RegexReplace](Text.RegexReplace)
 
 # [VBA](VBA)
 
