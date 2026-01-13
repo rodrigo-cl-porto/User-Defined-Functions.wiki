@@ -29,6 +29,7 @@
 - [StringEndsWith](StringEndsWith)
 - [StringStartsWith](StringStartsWith)
 - [SubstringIsInArray](SubstringIsInArray)
-- [Summation](Summation)- [AreArraysEquals](AreArraysEquals)
+- [Summation](Summation)
+- [TableHasQuery](TableHasQuery)
 
 # [Power Query](Power-Query-(M-Code))
