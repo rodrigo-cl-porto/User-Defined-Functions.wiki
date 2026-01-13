@@ -27,5 +27,6 @@
 - [StringContains](StringContains)
 - [StringEndsWith](StringEndsWith)
 - [StringStartsWith](StringStartsWith)
+- [SubstringIsInArray](SubstringIsInArray)
 
 # [Power Query](Power-Query-(M-Code))
