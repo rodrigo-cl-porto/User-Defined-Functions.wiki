@@ -1,5 +1,9 @@
 # [Home](Home)
 
+# [Power Query](Power-Query-(M-Code))
+
+- [Binary.Unzip](Binary.Unzip)
+
 # [VBA](VBA)
 
 - [AreArraysEquals](AreArraysEquals)
@@ -32,5 +36,3 @@
 - [Summation](Summation)
 - [TableHasQuery](TableHasQuery)
 - [WorksheetHasListObject](WorksheetHasListObject)
-
-# [Power Query](Power-Query-(M-Code))
