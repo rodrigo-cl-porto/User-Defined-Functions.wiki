@@ -25,5 +25,6 @@
 - [SendEmail](SendEmail)
 - [SetQueryFormula](SetQueryFormula)
 - [StringContains](StringContains)
+- [StringEndsWith](StringEndsWith)
 
 # [Power Query](Power-Query-(M-Code))
