@@ -16,5 +16,6 @@
 - [GetTableColumnNames](GetTableColumnNames)
 - [IsAllTrue](IsAllTrue)
 - [IsInArray](IsInArray)
+- [ListObjectExists](ListObjectExists)
 
 # [Power Query](Power-Query-(M-Code))
