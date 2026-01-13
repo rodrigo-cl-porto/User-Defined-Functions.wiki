@@ -17,5 +17,6 @@
 - [IsAllTrue](IsAllTrue)
 - [IsInArray](IsInArray)
 - [ListObjectExists](ListObjectExists)
+- [PreviousMonthNumber](PreviousMonthNumber)
 
 # [Power Query](Power-Query-(M-Code))
