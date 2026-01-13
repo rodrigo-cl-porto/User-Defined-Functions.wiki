@@ -6,6 +6,7 @@
 - [DateTime.ToUnixTime](DateTime.ToUnixTime)
 - [Decision.EntropyWeights](Decision.EntropyWeights)
 - [Decision.TOPSIS](Decision.TOPSIS)
+- [List.Correlation](List.Correlation)
 
 # [VBA](VBA)
 
