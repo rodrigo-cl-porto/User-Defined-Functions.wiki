@@ -12,5 +12,7 @@
 - [GetLetters](GetLetters)
 - [GetMonthNumberFromName](GetMonthNumberFromName)
 - [GetStringBetween](GetStringBetween)
+- [GetStringWithSubstringInArray](GetStringWithSubstringInArray)
+
 
 # [Power Query](Power-Query-(M-Code))
