@@ -13,6 +13,6 @@
 - [GetMonthNumberFromName](GetMonthNumberFromName)
 - [GetStringBetween](GetStringBetween)
 - [GetStringWithSubstringInArray](GetStringWithSubstringInArray)
-
+- [GetTableColumnNames](GetTableColumnNames)
 
 # [Power Query](Power-Query-(M-Code))
