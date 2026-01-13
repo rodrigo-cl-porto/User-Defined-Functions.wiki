@@ -10,6 +10,7 @@
 - [List.Intercept](List.Intercept)
 - [List.Outliers](List.Outliers)
 - [List.PopulationStdDev](List.PopulationStdDev)
+- [List.Primes](List.Primes)
 
 # [VBA](VBA)
 
