@@ -2,7 +2,7 @@ Removes consecutive double spaces from a text, replacing them with single spaces
 
 # Syntax
 
-```powerquery-m
+```fs
 Text.RemoveDoubleSpaces(
     inputText as text
 ) as text
