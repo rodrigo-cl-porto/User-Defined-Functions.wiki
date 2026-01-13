@@ -20,5 +20,6 @@
 - [PreviousMonthNumber](PreviousMonthNumber)
 - [RangeHasAnyFormula](RangeHasAnyFormula)
 - [RangeHasConstantValues](RangeHasConstantValues)
+- [RangeIsHidden](RangeIsHidden)
 
 # [Power Query](Power-Query-(M-Code))
