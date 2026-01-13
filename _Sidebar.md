@@ -30,6 +30,7 @@
 - [Text.CountChar](Text.CountChar)
 - [Text.ExtractNumbers](Text.ExtractNumbers)
 - [Text.HtmlToPlainText](Text.HtmlToPlainText)
+- [Text.RegexExtract](Text.RegexExtract)
 
 # [VBA](VBA)
 
