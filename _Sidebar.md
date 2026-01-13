@@ -11,5 +11,6 @@
 - [GetAllFileNames](GetAllFileNames)
 - [GetLetters](GetLetters)
 - [GetMonthNumberFromName](GetMonthNumberFromName)
+- [GetStringBetween](GetStringBetween)
 
 # [Power Query](Power-Query-(M-Code))
