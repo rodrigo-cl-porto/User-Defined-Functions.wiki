@@ -36,6 +36,7 @@
 - [Text.RegexTest](Text.RegexTest)
 - [Text.RemoveAccents](Text.RemoveAccents)
 - [Text.RemoveDoubleSpaces](Text.RemoveDoubleSpaces)
+- [Text.RemoveLetters](Text.RemoveLetters)
 
 # [VBA](VBA)
 
