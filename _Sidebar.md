@@ -21,5 +21,6 @@
 - [RangeHasAnyFormula](RangeHasAnyFormula)
 - [RangeHasConstantValues](RangeHasConstantValues)
 - [RangeIsHidden](RangeIsHidden)
+- [RangeToHtml](RangeToHtml)
 
 # [Power Query](Power-Query-(M-Code))
