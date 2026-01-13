@@ -34,6 +34,7 @@
 - [Text.RegexReplace](Text.RegexReplace)
 - [Text.RegexSplit](Text.RegexSplit)
 - [Text.RegexTest](Text.RegexTest)
+- [Text.RemoveAccents](Text.RemoveAccents)
 
 # [VBA](VBA)
 
