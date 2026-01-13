@@ -24,5 +24,6 @@
 - [RangeToHtml](RangeToHtml)
 - [SendEmail](SendEmail)
 - [SetQueryFormula](SetQueryFormula)
+- [StringContains](StringContains)
 
 # [Power Query](Power-Query-(M-Code))
