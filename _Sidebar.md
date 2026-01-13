@@ -9,6 +9,7 @@
 - [List.Correlation](List.Correlation)
 - [List.Intercept](List.Intercept)
 - [List.Outliers](List.Outliers)
+- [List.PopulationStdDev](List.PopulationStdDev)
 
 # [VBA](VBA)
 
