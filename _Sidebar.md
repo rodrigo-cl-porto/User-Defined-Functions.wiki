@@ -13,6 +13,7 @@
 - [List.Primes](List.Primes)
 - [List.Rank](List.Rank)
 - [List.Slope](List.Slope)
+- [List.Variance](List.Variance)
 
 # [VBA](VBA)
 
