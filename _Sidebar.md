@@ -12,6 +12,7 @@
 - [List.PopulationStdDev](List.PopulationStdDev)
 - [List.Primes](List.Primes)
 - [List.Rank](List.Rank)
+- [List.Slope](List.Slope)
 
 # [VBA](VBA)
 
