@@ -31,5 +31,6 @@
 - [SubstringIsInArray](SubstringIsInArray)
 - [Summation](Summation)
 - [TableHasQuery](TableHasQuery)
+- [WorksheetHasListObject](WorksheetHasListObject)
 
 # [Power Query](Power-Query-(M-Code))
