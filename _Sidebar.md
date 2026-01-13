@@ -24,6 +24,7 @@
 - [Table.AddColumnFromList](Table.AddColumnFromList)
 - [Table.CorrelationMatrix](Table.CorrelationMatrix)
 - [Table.NormalizeColumnNames](Table.NormalizeColumnNames)
+- [Table.NormalizeTextColumns](Table.NormalizeTextColumns)
 
 # [VBA](VBA)
 
