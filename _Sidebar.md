@@ -26,6 +26,7 @@
 - [Table.NormalizeColumnNames](Table.NormalizeColumnNames)
 - [Table.NormalizeTextColumns](Table.NormalizeTextColumns)
 - [Table.RemoveBlankColumns](Table.RemoveBlankColumns)
+- [Table.TransposeCorrectly](Table.TransposeCorrectly)
 
 # [VBA](VBA)
 
