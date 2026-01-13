@@ -18,6 +18,7 @@
 - [Number.FromRoman](Number.FromRoman)
 - [Number.IsInteger](Number.IsInteger)
 - [Number.IsPrime](Number.IsPrime)
+- [Number.ToRoman](Number.ToRoman)
 
 # [VBA](VBA)
 
