@@ -4,6 +4,7 @@
 
 - [Binary.Unzip](Binary.Unzip)
 - [DateTime.ToUnixTime](DateTime.ToUnixTime)
+- [Decision.EntropyWeights](Decision.EntropyWeights)
 
 # [VBA](VBA)
 
