@@ -25,6 +25,7 @@
 - [Table.CorrelationMatrix](Table.CorrelationMatrix)
 - [Table.NormalizeColumnNames](Table.NormalizeColumnNames)
 - [Table.NormalizeTextColumns](Table.NormalizeTextColumns)
+- [Table.RemoveBlankColumns](Table.RemoveBlankColumns)
 
 # [VBA](VBA)
 
