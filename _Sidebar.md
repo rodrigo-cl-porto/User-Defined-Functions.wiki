@@ -18,5 +18,6 @@
 - [IsInArray](IsInArray)
 - [ListObjectExists](ListObjectExists)
 - [PreviousMonthNumber](PreviousMonthNumber)
+- [RangeHasAnyFormula](RangeHasAnyFormula)
 
 # [Power Query](Power-Query-(M-Code))
