@@ -3,6 +3,7 @@
 # [Power Query](Power-Query-(M-Code))
 
 - [Binary.Unzip](Binary.Unzip)
+- [DateTime.ToUnixTime](DateTime.ToUnixTime)
 
 # [VBA](VBA)
 
