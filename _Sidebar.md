@@ -14,6 +14,7 @@
 - [List.Rank](List.Rank)
 - [List.Slope](List.Slope)
 - [List.Variance](List.Variance)
+- [List.WeightedAverage](List.WeightedAverage)
 
 # [VBA](VBA)
 
