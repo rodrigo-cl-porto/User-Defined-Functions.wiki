@@ -38,6 +38,7 @@
 - [Text.RemoveDoubleSpaces](Text.RemoveDoubleSpaces)
 - [Text.RemoveLetters](Text.RemoveLetters)
 - [Text.RemoveNumerals](Text.RemoveNumerals)
+- [Text.RemovePunctuations](Text.RemovePunctuations)
 
 # [VBA](VBA)
 
