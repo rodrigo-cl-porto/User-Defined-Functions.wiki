@@ -1,4 +1,4 @@
-Converts a Power Query datetime value to Unix time (seconds since 1970-01-01 00:00:00).
+**Converts a Power Query datetime value to Unix time (seconds since 1970-01-01 00:00:00).**
 
 # Syntax
 
