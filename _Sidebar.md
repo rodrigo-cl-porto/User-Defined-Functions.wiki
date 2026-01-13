@@ -21,6 +21,7 @@
 - [Number.ToRoman](Number.ToRoman)
 - [Statistical.NormDist](Statistical.NormDist)
 - [Statistical.NormInv](Statistical.NormInv)
+- [Table.AddColumnFromList](Table.AddColumnFromList)
 
 # [VBA](VBA)
 
