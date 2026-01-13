@@ -32,6 +32,7 @@
 - [Text.HtmlToPlainText](Text.HtmlToPlainText)
 - [Text.RegexExtract](Text.RegexExtract)
 - [Text.RegexReplace](Text.RegexReplace)
+- [Text.RegexSplit](Text.RegexSplit)
 
 # [VBA](VBA)
 
