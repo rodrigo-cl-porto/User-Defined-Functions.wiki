@@ -33,6 +33,7 @@
 - [Text.RegexExtract](Text.RegexExtract)
 - [Text.RegexReplace](Text.RegexReplace)
 - [Text.RegexSplit](Text.RegexSplit)
+- [Text.RegexTest](Text.RegexTest)
 
 # [VBA](VBA)
 
