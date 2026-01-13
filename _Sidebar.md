@@ -15,6 +15,7 @@
 - [List.Slope](List.Slope)
 - [List.Variance](List.Variance)
 - [List.WeightedAverage](List.WeightedAverage)
+- [Number.FromRoman](Number.FromRoman)
 
 # [VBA](VBA)
 
