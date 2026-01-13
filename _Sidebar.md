@@ -1,4 +1,4 @@
-# [Home](Home)
+# [Home](User-Defined Functions)
 
 # [Power Query](Power-Query-(M-Code))
 
