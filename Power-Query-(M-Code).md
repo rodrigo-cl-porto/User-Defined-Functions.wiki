@@ -8,7 +8,7 @@
     </thead>
     <tbody>
         <tr>
-            <td><a href="./src/power_query_m/Binary.Unzip.pq"><code>Binary.Unzip</code></a></td>
+            <td><a href="../src/power_query_m/Binary.Unzip.pq"><code>Binary.Unzip</code></a></td>
             <td>Extracts file from a compressed ZIP file</td>
             <td align="center">
                 <a href="./docs/power_query_m/Binary.Unzip.md">📄</a>
