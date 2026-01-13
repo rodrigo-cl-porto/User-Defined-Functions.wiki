@@ -16,6 +16,7 @@
 - [List.Variance](List.Variance)
 - [List.WeightedAverage](List.WeightedAverage)
 - [Number.FromRoman](Number.FromRoman)
+- [Number.IsInteger](Number.IsInteger)
 
 # [VBA](VBA)
 
