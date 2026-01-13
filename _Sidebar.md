@@ -15,5 +15,6 @@
 - [GetStringWithSubstringInArray](GetStringWithSubstringInArray)
 - [GetTableColumnNames](GetTableColumnNames)
 - [IsAllTrue](IsAllTrue)
+- [IsInArray](IsInArray)
 
 # [Power Query](Power-Query-(M-Code))
