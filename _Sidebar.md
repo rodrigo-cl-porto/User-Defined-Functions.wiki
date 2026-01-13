@@ -10,5 +10,6 @@
 - [FileNameIsValid](FileNameIsValid)
 - [GetAllFileNames](GetAllFileNames)
 - [GetLetters](GetLetters)
+- [GetMonthNumberFromName](GetMonthNumberFromName)
 
 # [Power Query](Power-Query-(M-Code))
