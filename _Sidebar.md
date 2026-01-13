@@ -23,5 +23,6 @@
 - [RangeIsHidden](RangeIsHidden)
 - [RangeToHtml](RangeToHtml)
 - [SendEmail](SendEmail)
+- [SetQueryFormula](SetQueryFormula)
 
 # [Power Query](Power-Query-(M-Code))
