@@ -1,4 +1,4 @@
-Checks if a file exists at the specified file path.
+**Checks if a file exists at the specified file path.**
 
 # Syntax
 
