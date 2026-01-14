@@ -1,4 +1,4 @@
-Returns the header names of an Excel ListObject (table) as a zero-based string array.
+**Returns the header names of an Excel ListObject (table) as a zero-based string array.**
 
 # Syntax
 
