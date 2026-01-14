@@ -1,4 +1,4 @@
-Retrieves an array of all file names from a specified folder and its subfolders, with optional file extension filtering.
+**Retrieves an array of all file names from a specified folder and its subfolders, with optional file extension filtering.**
 
 # Syntax
 
