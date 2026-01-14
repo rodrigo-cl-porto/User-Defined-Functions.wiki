@@ -1,4 +1,4 @@
-Modifies a Power Query formula in the current workbook based on a given value, handling different data types appropriately.
+**Modifies a Power Query formula in the current workbook based on a given value, handling different data types appropriately.**
 
 # Syntax
 
