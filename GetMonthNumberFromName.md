@@ -1,4 +1,4 @@
-Converts a month name to its corresponding numeric value (1-12).
+**Converts a month name to its corresponding numeric value (1-12).**
 
 # Syntax
 
