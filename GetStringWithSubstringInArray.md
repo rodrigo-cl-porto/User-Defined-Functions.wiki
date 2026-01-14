@@ -1,4 +1,4 @@
-Searches through an array of strings and returns the first string that contains a specified substring.
+**Searches through an array of strings and returns the first string that contains a specified substring.**
 
 # Syntax
 
