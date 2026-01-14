@@ -1,4 +1,4 @@
-Checks if a string ends with another string, with optional case sensitivity.
+**Checks if a string ends with another string, with optional case sensitivity.**
 
 # Syntax
 
