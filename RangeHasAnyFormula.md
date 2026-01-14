@@ -1,4 +1,4 @@
-Checks if a given range contains any cell with formulas.
+**Checks if a given range contains any cell with formulas.**
 
 # Syntax
 
