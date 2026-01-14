@@ -1,4 +1,4 @@
-Disables the "Refresh All" functionality for OLEDB connections in a specified workbook.
+**Disables the "Refresh All" functionality for OLEDB connections in a specified workbook.**
 
 # Syntax
 
