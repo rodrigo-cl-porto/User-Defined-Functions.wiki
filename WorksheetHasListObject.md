@@ -1,4 +1,4 @@
-Checks if a worksheet contains at least one ListObject (Excel table).
+**Checks if a worksheet contains at least one ListObject (Excel table).**
 
 # Syntax
 
