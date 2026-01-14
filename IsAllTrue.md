@@ -1,4 +1,4 @@
-Checks if all elements in a boolean array are `True`.
+**Checks if all elements in a boolean array are `True`.**
 
 # Syntax
 
