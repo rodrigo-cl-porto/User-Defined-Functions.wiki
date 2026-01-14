@@ -1,4 +1,4 @@
-Checks if a given string can be used as a valid file name by checking for illegal characters.
+**Checks if a given string can be used as a valid file name by checking for illegal characters.**
 
 # Syntax
 
