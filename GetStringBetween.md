@@ -1,4 +1,4 @@
-Extracts a string between two specified delimiters.
+**Extracts a string between two specified delimiters.**
 
 # Syntax
 
