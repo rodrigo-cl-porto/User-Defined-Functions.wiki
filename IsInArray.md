@@ -1,4 +1,4 @@
-Checks whether a value exists in a one-dimensional array.
+**Checks whether a value exists in a one-dimensional array.**
 
 # Syntax
 
