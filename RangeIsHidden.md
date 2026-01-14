@@ -1,4 +1,4 @@
-Checks if a given range is entirely hidden (no visible cells).
+**Checks if a given range is entirely hidden (no visible cells).**
 
 # Syntax
 
