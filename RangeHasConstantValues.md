@@ -1,4 +1,4 @@
-Checks whether a given range contains any constant (non-formula) cell.
+**Checks whether a given range contains any constant (non-formula) cell.**
 
 # Syntax
 
