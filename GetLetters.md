@@ -1,4 +1,4 @@
-Extracts only ASCII letters (a–z) from a string and returns them in lowercase.
+**Extracts only ASCII letters (a–z) from a string and returns them in lowercase.**
 
 # Syntax
 
