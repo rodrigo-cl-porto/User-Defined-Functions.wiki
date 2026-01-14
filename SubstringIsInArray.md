@@ -1,4 +1,4 @@
-Searches a one-dimensional array for any string element that contains a specified substring and returns `True` on the first match.
+**Searches a one-dimensional array for any string element that contains a specified substring and returns `True` on the first match.**
 
 # Syntax
 
