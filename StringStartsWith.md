@@ -1,4 +1,4 @@
-Checks if a string starts with a specified substring, with optional case sensitivity.
+**Checks if a string starts with a specified substring, with optional case sensitivity.**
 
 # Syntax
 
