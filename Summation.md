@@ -1,4 +1,4 @@
-Computes the numeric summation of a mathematical expression over an integer index range.
+**Computes the numeric summation of a mathematical expression over an integer index range.**
 
 # Syntax
 
