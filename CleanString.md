@@ -1,4 +1,4 @@
-Cleans a string by removing or replacing special and control characters with spaces.
+**Cleans a string by removing or replacing special and control characters with spaces.**
 
 # Syntax
 
