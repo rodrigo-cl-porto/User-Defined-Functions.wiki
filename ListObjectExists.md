@@ -1,4 +1,4 @@
-Checks whether a ListObject (Excel table) with a given name exists in a workbook.
+**Checks whether a ListObject (Excel table) with a given name exists in a workbook.**
 
 # Syntax
 
