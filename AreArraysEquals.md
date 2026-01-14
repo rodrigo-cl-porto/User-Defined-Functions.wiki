@@ -1,4 +1,4 @@
-Compares two arrays to check if they are equal, meaning they have the same size and identical elements in the same order.
+**Compares two arrays to check if they are equal, meaning they have the same size and identical elements in the same order.**
 
 # Syntax
 
