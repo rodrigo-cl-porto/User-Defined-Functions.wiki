@@ -1,4 +1,4 @@
-Checks if a string contains another string as a substring, with optional case sensitivity.
+**Checks if a string contains another string as a substring, with optional case sensitivity.**
 
 # Syntax
 
