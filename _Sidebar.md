@@ -1,6 +1,6 @@
 # [User-Defined Functions](Home)
 
-# [Power Query](Power-Query-(M-Code))
+## [Power Query](Power-Query-(M-Code))
 
 - [Binary.Unzip](Binary.Unzip) [🔗‍️](../blob/main/src/power_query_m/Binary.Unzip.pq)
 - [DateTime.ToUnixTime](DateTime.ToUnixTime) [🔗‍️](../blob/main/src/power_query_m/DateTime.ToUnixTime.pq)
@@ -42,7 +42,7 @@
 - [Text.RemoveStopwords](Text.RemoveStopwords) [🔗‍️](../blob/main/src/power_query_m/Text.RemoveStopwords.pq)
 - [Text.RemoveWeirdChars](Text.RemoveWeirdChars) [🔗‍️](../blob/main/src/power_query_m/Text.RemoveWeirdChars.pq)
 
-# [VBA](VBA)
+## [VBA](VBA)
 
 - [AreArraysEquals](AreArraysEquals) [🔗‍️](../blob/main/src/vba/AreArraysEquals.vba)
 - [AutoFillFormulas](AutoFillFormulas) [🔗‍️](../blob/main/src/vba/AutoFillFormulas.vba)
